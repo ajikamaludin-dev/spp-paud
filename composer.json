@@ -9,17 +9,16 @@
     "license": "MIT",
     "require": {
         "php": "^8.3",
-        "laravel/framework": "^12.53.0",
-        "laravel/tinker": "^2.11.1",
-        "laravel/ui": "^4.6.1",
-        "maatwebsite/excel": "^3.1.67",
-        "php-flasher/flasher-laravel": "^2.4.0"
+        "laravel/framework": "^13.0",
+        "laravel/tinker": "^3.0",
+        "laravel/ui": "^4.6.3",
+        "maatwebsite/excel": "^3.1.68",
+        "php-flasher/flasher-laravel": "^2.5.0"
     },
     "require-dev": {
-        "beyondcode/laravel-dump-server": "^2.1",
         "filp/whoops": "^2.18.4",
         "nunomaduro/collision": "^8.9.1",
-        "phpunit/phpunit": "^11.5.55"
+        "phpunit/phpunit": "^12.5.14"
     },
     "config": {
         "optimize-autoloader": true,
