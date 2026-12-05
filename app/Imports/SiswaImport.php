@@ -16,7 +16,7 @@ class SiswaImport implements ToCollection
     *
     * @return \Illuminate\Database\Eloquent\Model|null
     */
-    public function collection(Collection $rows)
+    public function collection(Collection $rows): void
     {
         foreach ($rows as $index => $row) 
         {
