@@ -94,6 +94,14 @@
         Route::get('kuitansi', 'KuitansiController@index')->name('kuitansi.index');
         Route::post('kuitansi', 'KuitansiController@store')->name('kuitansi.store');
         Route::get('kuitansi/{kuitansi}', 'KuitansiController@print')->name('kuitansi.print');
+
+        // Internal AJAX endpoints (same URLs/names, protected by web session, CSRF, and auth:web)
+        Route::prefix('api')->middleware('throttle:60,1')->group(function () {
+            Route::get('saldo/{siswa?}', 'SiswaController@getSaldo')->name('api.getsaldo');
+            Route::post('menabung/{siswa?}', 'TabunganController@menabung')->name('api.menabung');
+            Route::get('tagihan/{siswa?}', 'TransaksiController@tagihan')->name('api.gettagihan');
+            Route::post('transaksi-spp/{siswa?}', 'TransaksiController@store')->name('api.tagihan');
+        });
     });
 // });
 

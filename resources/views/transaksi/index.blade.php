@@ -303,6 +303,9 @@
                     $.ajax({
                         type: "POST",
                         url: "{{ route('api.tagihan') }}/"+siswa_id,
+                        headers: {
+                            'X-CSRF-TOKEN': '{{ csrf_token() }}'
+                        },
                         data: {
                             tagihan_id : tagihan_id,
                             siswa_id : siswa_id,

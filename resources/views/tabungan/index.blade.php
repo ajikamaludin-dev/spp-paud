@@ -218,6 +218,9 @@
                     $.ajax({
                     type: "POST",
                     url: "{{ route('api.menabung') }}/"+siswa_id,
+                    headers: {
+                        'X-CSRF-TOKEN': '{{ csrf_token() }}'
+                    },
                     data: {
                         tipe : keperluan,
                         siswa_id : siswa_id,
